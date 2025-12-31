@@ -32,7 +32,7 @@
   letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #fff;
-  font-size: clamp(40px, 5vw, 68px);
+  font-size: clamp(40px, 5vw, 55px);
   line-height: 1.05;
 }
 

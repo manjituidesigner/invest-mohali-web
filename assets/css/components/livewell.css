@@ -1,0 +1,793 @@
+.livewell-hero {
+  position: relative;
+  padding: 92px 0 74px;
+  background-image: url("/assets/images/wellbeing-live-B-xRL2ZG.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.livewell-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(11, 18, 32, 0.82) 0%, rgba(11, 18, 32, 0.88) 55%, rgba(11, 18, 32, 0.94) 100%),
+    radial-gradient(700px 360px at 50% 20%, rgba(245, 159, 10, 0.10), rgba(0, 0, 0, 0) 60%);
+}
+
+.livewell-hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.livewell-hero-title {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #fff;
+  font-size: clamp(40px, 5vw, 55px);
+  line-height: 1.05;
+}
+
+.livewell-hero-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.livewell-hero-mark .bi {
+  font-size: 36px;
+  color: var(--im-color-primary);
+}
+
+.livewell-hero-title .word {
+  color: #fff;
+}
+
+.livewell-hero-title .word.accent {
+  color: var(--im-color-primary);
+}
+
+.livewell-hero-subtitle {
+  margin: 10px auto 0;
+  max-width: 740px;
+  font-family: var(--im-font-heading);
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.livewell-testimonials {
+  margin: 40px auto 0;
+  max-width: 860px;
+}
+
+.livewell-testimonial {
+  padding: 22px 18px 28px;
+}
+
+.livewell-quote {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  border: 1px solid rgba(245, 159, 10, 0.45);
+  color: var(--im-color-primary);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.livewell-quote .bi {
+  font-size: 18px;
+}
+
+.livewell-testimonial-text {
+  margin: 0 auto;
+  max-width: 760px;
+  font-family: var(--im-font-heading);
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.livewell-testimonial-meta {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.livewell-testimonial-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(245, 159, 10, 0.35);
+  border: 1px solid rgba(245, 159, 10, 0.65);
+}
+
+.livewell-testimonial-name {
+  font-weight: 800;
+  font-size: 13px;
+  color: #fff;
+}
+
+.livewell-testimonial-role {
+  font-size: 11px;
+  color: rgba(245, 159, 10, 0.85);
+}
+
+.livewell-indicators {
+  margin: 20px auto 0;
+}
+
+.livewell-indicators [data-bs-target] {
+  width: 18px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  border: 0;
+  margin: 0 4px;
+}
+
+.livewell-indicators .active {
+  background: var(--im-color-primary);
+}
+
+.livewell-growth {
+  padding: 76px 0 86px;
+  background: #0b1220;
+}
+
+.livewell-growth-head {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.livewell-growth-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  font-size: clamp(26px, 3.2vw, 32px);
+}
+
+.livewell-growth-title .accent {
+  color: var(--im-color-primary);
+}
+
+.livewell-growth-subtitle {
+  margin-top: 8px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.livewell-growth-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.28fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.livewell-growth-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  max-height: 340px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.livewell-hospitality {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.livewell-hospitality-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.livewell-hospitality-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.28fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.livewell-hospitality-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  max-height: 340px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.livewell-hospitality-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.livewell-hospitality-title .accent {
+  color: var(--im-color-primary);
+}
+
+.livewell-hospitality-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 159, 10, 0.35);
+  background: rgba(245, 159, 10, 0.12);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.livewell-hospitality-pill .bi {
+  color: rgba(245, 159, 10, 0.95);
+}
+
+.livewell-hospitality-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.livewell-healthcare {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.livewell-healthcare-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.livewell-healthcare-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.28fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.livewell-healthcare-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  max-height: 340px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.livewell-healthcare-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.livewell-healthcare-title .accent {
+  color: var(--im-color-primary);
+}
+
+.livewell-healthcare-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  background: rgba(239, 68, 68, 0.12);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.livewell-healthcare-pill .bi {
+  color: rgba(239, 68, 68, 0.95);
+}
+
+.livewell-healthcare-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.livewell-housing {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.livewell-housing-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.livewell-housing-grid {
+  display: grid;
+  grid-template-columns: 1.28fr 0.92fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.livewell-housing-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.livewell-housing-title .accent {
+  color: var(--im-color-primary);
+}
+
+.livewell-housing-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.livewell-housing-pill .bi {
+  color: rgba(34, 211, 238, 0.95);
+}
+
+.livewell-housing-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.livewell-housing-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  max-height: 340px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.livewell-growth-kicker {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.livewell-growth-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.livewell-growth-pill .bi {
+  color: #22c55e;
+}
+
+.livewell-growth-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.livewell-metric {
+  padding: 22px 18px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.livewell-metric-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  border: 1px solid currentColor;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.livewell-metric-icon .bi {
+  font-family: "bootstrap-icons" !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-block;
+  font-size: 20px;
+}
+
+.livewell-metric-value {
+  text-align: center;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  font-size: 22px;
+  color: inherit;
+}
+
+.livewell-metric-label {
+  margin-top: 6px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--im-color-primary);
+}
+
+.livewell-metric-sub {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.livewell-metric--green {
+  color: #22c55e;
+}
+
+.livewell-metric--blue {
+  color: #22d3ee;
+}
+
+.livewell-metric--pink {
+  color: #ec4899;
+}
+
+.livewell-metric--purple {
+  color: #a855f7;
+}
+
+.livewell-metric--gold {
+  color: var(--im-color-primary);
+}
+
+.livewell-planning {
+  padding: 74px 0 88px;
+  background: #0b1220;
+}
+
+.livewell-planning-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.livewell-planning-grid {
+  display: grid;
+  grid-template-columns: 1.65fr 0.95fr;
+  gap: 42px;
+  align-items: start;
+}
+
+.livewell-planning-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.livewell-planning-title .accent {
+  color: #fff;
+}
+
+.livewell-planning-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.livewell-planning-pill .bi {
+  color: rgba(168, 85, 247, 0.95);
+}
+
+.livewell-planning-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.livewell-feature-card {
+  display: grid;
+  grid-template-columns: 40px 1fr;
+  grid-template-areas:
+    "icon title"
+    "sub sub";
+  column-gap: 14px;
+  row-gap: 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  padding: 18px 18px 14px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.livewell-feature-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb, var(--livewell-feature-accent, var(--im-color-primary)) 55%, transparent);
+  background: color-mix(in srgb, var(--livewell-feature-accent, var(--im-color-primary)) 18%, rgba(0, 0, 0, 0));
+  color: var(--livewell-feature-accent, var(--im-color-primary));
+  flex: 0 0 auto;
+  grid-area: icon;
+}
+
+.livewell-feature-body {
+  min-width: 0;
+  grid-area: title;
+  align-self: center;
+}
+
+.livewell-feature-icon .bi {
+  font-family: "bootstrap-icons" !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-block;
+  font-size: 18px;
+}
+
+.livewell-feature-title {
+  font-weight: 900;
+  font-size: 13px;
+  color: var(--im-color-primary);
+}
+
+.livewell-feature-sub {
+  grid-area: sub;
+  margin-top: 0;
+  font-size: 11px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.livewell-feature-card--blue {
+  --livewell-feature-accent: #22d3ee;
+}
+
+.livewell-feature-card--green {
+  --livewell-feature-accent: #22c55e;
+}
+
+.livewell-feature-card--gold {
+  --livewell-feature-accent: var(--im-color-primary);
+}
+
+.livewell-feature-card--pink {
+  --livewell-feature-accent: #ec4899;
+}
+
+.livewell-feature-card--purple {
+  --livewell-feature-accent: #a855f7;
+}
+
+.livewell-feature-card--blue .livewell-feature-title,
+.livewell-feature-card--green .livewell-feature-title,
+.livewell-feature-card--pink .livewell-feature-title,
+.livewell-feature-card--purple .livewell-feature-title {
+  color: var(--livewell-feature-accent);
+}
+
+.livewell-planning-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  max-height: 360px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .livewell-hero {
+    padding: 76px 0 64px;
+  }
+
+  .livewell-hero-mark .bi {
+    font-size: 30px;
+  }
+
+  .livewell-hero-subtitle {
+    font-size: 13px;
+  }
+
+  .livewell-testimonials {
+    margin-top: 30px;
+  }
+
+  .livewell-testimonial-text {
+    font-size: 14px;
+  }
+
+  .livewell-growth {
+    padding: 62px 0 70px;
+  }
+
+  .livewell-growth-head {
+    margin-bottom: 30px;
+  }
+
+  .livewell-growth-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .livewell-growth-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .livewell-metric-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .livewell-metric-icon .bi {
+    font-size: 18px;
+  }
+
+  .livewell-growth-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .livewell-planning {
+    padding: 62px 0 70px;
+  }
+
+  .livewell-planning-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .livewell-planning-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .livewell-planning-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .livewell-healthcare {
+    padding: 0 0 70px;
+  }
+
+  .livewell-healthcare-divider {
+    margin: 0 0 30px;
+  }
+
+  .livewell-healthcare-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .livewell-healthcare-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .livewell-healthcare-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .livewell-housing {
+    padding: 0 0 70px;
+  }
+
+  .livewell-housing-divider {
+    margin: 0 0 30px;
+  }
+
+  .livewell-housing-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .livewell-housing-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .livewell-housing-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .livewell-hospitality {
+    padding: 0 0 70px;
+  }
+
+  .livewell-hospitality-divider {
+    margin: 0 0 30px;
+  }
+
+  .livewell-hospitality-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .livewell-hospitality-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .livewell-hospitality-cards {
+    grid-template-columns: 1fr;
+  }
+}

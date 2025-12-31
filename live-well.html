@@ -13,6 +13,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
 
     <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="stylesheet" href="./assets/css/components/livewell.css" />
 
     <style>
       :root { --im-font-sans: "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, "Noto Sans", "Liberation Sans", sans-serif; }
@@ -169,9 +170,278 @@
       </nav>
     </header>
 
-    <section class="section">
+    <section class="livewell-hero">
       <div class="container container-im">
-        <h1 class="h3" style="color: #0b1220; font-weight: 900;">Live Well</h1>
+        <div class="livewell-hero-inner">
+          <h1 class="livewell-hero-title">
+            <span class="livewell-hero-mark"><i class="bi bi-house"></i></span>
+            <span class="word">LIVE</span><span class="word accent">WELL</span>
+          </h1>
+          <div class="livewell-hero-subtitle">Mohali emerging as India's most livable urban area via smart planning, green &amp; clean spaces and reliable infrastructure</div>
+
+          <div id="livewellTestimonials" class="carousel slide livewell-testimonials" data-bs-ride="carousel" data-bs-interval="6500">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="livewell-testimonial">
+                  <div class="livewell-quote"><i class="bi bi-quote"></i></div>
+                  <div class="livewell-testimonial-text">&ldquo;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.&rdquo;</div>
+                  <div class="livewell-testimonial-meta">
+                    <span class="livewell-testimonial-avatar" aria-hidden="true"></span>
+                    <div>
+                      <div class="livewell-testimonial-name">Firstname Lastname</div>
+                      <div class="livewell-testimonial-role">Designation, Company</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="livewell-testimonial">
+                  <div class="livewell-quote"><i class="bi bi-quote"></i></div>
+                  <div class="livewell-testimonial-text">&ldquo;Mohali offers a balanced lifestyle with well-planned sectors, green avenues, and dependable civic infrastructure—ideal for families and professionals alike.&rdquo;</div>
+                  <div class="livewell-testimonial-meta">
+                    <span class="livewell-testimonial-avatar" aria-hidden="true"></span>
+                    <div>
+                      <div class="livewell-testimonial-name">Firstname Lastname</div>
+                      <div class="livewell-testimonial-role">Designation, Company</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="livewell-testimonial">
+                  <div class="livewell-quote"><i class="bi bi-quote"></i></div>
+                  <div class="livewell-testimonial-text">&ldquo;From healthcare and education to connectivity and community spaces, the city supports a high quality of life and sustainable living.&rdquo;</div>
+                  <div class="livewell-testimonial-meta">
+                    <span class="livewell-testimonial-avatar" aria-hidden="true"></span>
+                    <div>
+                      <div class="livewell-testimonial-name">Firstname Lastname</div>
+                      <div class="livewell-testimonial-role">Designation, Company</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-indicators livewell-indicators">
+              <button type="button" data-bs-target="#livewellTestimonials" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+              <button type="button" data-bs-target="#livewellTestimonials" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+              <button type="button" data-bs-target="#livewellTestimonials" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="livewell-growth">
+      <div class="container container-im">
+        <div class="livewell-growth-head">
+          <h2 class="livewell-growth-title">World-Class Living <span class="accent">Standards</span> &amp; Infrastructure</h2>
+          <div class="livewell-growth-subtitle">Key Growth Drivers</div>
+        </div>
+
+        <div class="livewell-growth-grid">
+          <div class="livewell-growth-media">
+            <img src="./assets/images/wellbeing-live-B-xRL2ZG.jpg" alt="World-class living standards" />
+          </div>
+
+          <div class="livewell-growth-content">
+            <h3 class="livewell-growth-kicker">Green, Clean &amp; Safe Living</h3>
+            <div class="livewell-growth-pill"><i class="bi bi-leaf"></i> Sustainable Urban Living</div>
+
+            <div class="livewell-growth-cards">
+              <div class="livewell-metric livewell-metric--green">
+                <div class="livewell-metric-icon"><i class="bi bi-leaf"></i></div>
+                <div class="livewell-metric-value">&lt;120</div>
+                <div class="livewell-metric-label">Better AQI</div>
+                <div class="livewell-metric-sub">Annual avg. AQI &lt;120 vs other Indian urban clusters</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--blue">
+                <div class="livewell-metric-icon"><i class="bi bi-shield-check"></i></div>
+                <div class="livewell-metric-value">Top 10</div>
+                <div class="livewell-metric-label">Safety Ranking</div>
+                <div class="livewell-metric-sub">Consistently ranks in top 10 cities for safety in India</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="livewell-planning">
+      <div class="livewell-planning-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="livewell-planning-grid">
+          <div class="livewell-planning-content">
+            <h2 class="livewell-planning-title">Urban Planning <span class="accent">Excellence</span></h2>
+            <div class="livewell-planning-pill"><i class="bi bi-grid"></i> Smart City Infrastructure</div>
+
+            <div class="livewell-planning-cards">
+              <div class="livewell-feature-card livewell-feature-card--blue">
+                <div class="livewell-feature-icon"><i class="bi bi-geo-alt"></i></div>
+                <div class="livewell-feature-body">
+                  <div class="livewell-feature-title">Highway Access</div>
+                </div>
+                <div class="livewell-feature-sub">Robust SH &amp; NH connectivity; 4-5 hours from Delhi &amp; Amritsar</div>
+              </div>
+
+              <div class="livewell-feature-card livewell-feature-card--green">
+                <div class="livewell-feature-icon"><i class="bi bi-tree"></i></div>
+                <div class="livewell-feature-body">
+                  <div class="livewell-feature-title">Green Design</div>
+                </div>
+                <div class="livewell-feature-sub">New Chandigarh's open low density design with abundant green cover</div>
+              </div>
+
+              <div class="livewell-feature-card livewell-feature-card--gold">
+                <div class="livewell-feature-icon"><i class="bi bi-leaf"></i></div>
+                <div class="livewell-feature-body">
+                  <div class="livewell-feature-title">Nature Access</div>
+                </div>
+                <div class="livewell-feature-sub">Immediate access to lakes, forests &amp; Shivalik foothills</div>
+              </div>
+
+              <div class="livewell-feature-card livewell-feature-card--pink">
+                <div class="livewell-feature-icon"><i class="bi bi-grid-3x3-gap"></i></div>
+                <div class="livewell-feature-body">
+                  <div class="livewell-feature-title">Grid Layout</div>
+                </div>
+                <div class="livewell-feature-sub">Efficient mobility and planned growth via grid layout</div>
+              </div>
+
+              <div class="livewell-feature-card livewell-feature-card--purple">
+                <div class="livewell-feature-icon"><i class="bi bi-airplane"></i></div>
+                <div class="livewell-feature-body">
+                  <div class="livewell-feature-title">Airport Access</div>
+                </div>
+                <div class="livewell-feature-sub">International airport within 20 minutes of Mohali</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="livewell-planning-media">
+            <img src="./assets/images/wellbeing-work-C60LI0Q7.jpg" alt="Urban planning excellence" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="livewell-healthcare">
+      <div class="livewell-healthcare-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="livewell-healthcare-grid">
+          <div class="livewell-healthcare-media">
+            <img src="./assets/images/livewell-healthcare-A_e9vcue.jpg" alt="Healthcare ecosystem" />
+          </div>
+
+          <div class="livewell-healthcare-content">
+            <h2 class="livewell-healthcare-title">Healthcare <span class="accent">Ecosystem</span></h2>
+            <div class="livewell-healthcare-pill"><i class="bi bi-heart-pulse"></i> Regional Healthcare Hub</div>
+
+            <div class="livewell-healthcare-cards">
+              <div class="livewell-metric livewell-metric--blue">
+                <div class="livewell-metric-icon"><i class="bi bi-hospital"></i></div>
+                <div class="livewell-metric-value">5+</div>
+                <div class="livewell-metric-label">Marquee Hospitals</div>
+                <div class="livewell-metric-sub">National &amp; global brands</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--green">
+                <div class="livewell-metric-icon"><i class="bi bi-hospital"></i></div>
+                <div class="livewell-metric-value">10K</div>
+                <div class="livewell-metric-label">Hospital Beds</div>
+                <div class="livewell-metric-sub">Serving multi-state catchment</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--purple">
+                <div class="livewell-metric-icon"><i class="bi bi-people"></i></div>
+                <div class="livewell-metric-value">5</div>
+                <div class="livewell-metric-label">Beds per 1000</div>
+                <div class="livewell-metric-sub">Above national average</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="livewell-housing">
+      <div class="livewell-housing-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="livewell-housing-grid">
+          <div class="livewell-housing-content">
+            <h2 class="livewell-housing-title">Housing <span class="accent">Quality</span></h2>
+            <div class="livewell-housing-pill"><i class="bi bi-house-door"></i> Premium Residential Options</div>
+
+            <div class="livewell-housing-cards">
+              <div class="livewell-metric livewell-metric--blue">
+                <div class="livewell-metric-icon"><i class="bi bi-buildings"></i></div>
+                <div class="livewell-metric-value">33Mn+</div>
+                <div class="livewell-metric-label">Soft Residential</div>
+                <div class="livewell-metric-sub">Luxury green societies</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--green">
+                <div class="livewell-metric-icon"><i class="bi bi-house"></i></div>
+                <div class="livewell-metric-value">80+</div>
+                <div class="livewell-metric-label">Planned Societies</div>
+                <div class="livewell-metric-sub">70%+ average absorption</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--purple">
+                <div class="livewell-metric-icon"><i class="bi bi-people"></i></div>
+                <div class="livewell-metric-value">15+</div>
+                <div class="livewell-metric-label">Grade A Developers</div>
+                <div class="livewell-metric-sub">National &amp; regional</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="livewell-housing-media">
+            <img src="./assets/images/livewell-housing-Cw79qyCv.jpg" alt="Housing quality" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="livewell-hospitality">
+      <div class="livewell-hospitality-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="livewell-hospitality-grid">
+          <div class="livewell-hospitality-media">
+            <img src="./assets/images/livewell-hospitality-BDTFOWA4.jpg" alt="Hospitality hub" />
+          </div>
+
+          <div class="livewell-hospitality-content">
+            <h2 class="livewell-hospitality-title">Hospitality <span class="accent">Hub</span></h2>
+            <div class="livewell-hospitality-pill"><i class="bi bi-star-fill"></i> Premium Hospitality Destination</div>
+
+            <div class="livewell-hospitality-cards">
+              <div class="livewell-metric livewell-metric--gold">
+                <div class="livewell-metric-icon"><i class="bi bi-buildings"></i></div>
+                <div class="livewell-metric-value">73%</div>
+                <div class="livewell-metric-label">High Occupancy</div>
+                <div class="livewell-metric-sub">Across branded hotels, higher vs. most Tier 2 cities</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--pink">
+                <div class="livewell-metric-icon"><i class="bi bi-key"></i></div>
+                <div class="livewell-metric-value">3,000+</div>
+                <div class="livewell-metric-label">Branded Keys</div>
+                <div class="livewell-metric-sub">Available room inventory</div>
+              </div>
+
+              <div class="livewell-metric livewell-metric--purple">
+                <div class="livewell-metric-icon"><i class="bi bi-people"></i></div>
+                <div class="livewell-metric-value">Diversified</div>
+                <div class="livewell-metric-label">Demand Portfolio</div>
+                <div class="livewell-metric-sub">Leisure, Corporate &amp; MICE, Weddings &amp; Transit</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 

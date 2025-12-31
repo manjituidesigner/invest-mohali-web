@@ -526,6 +526,16 @@
             dot.className = 'elp-modal-dot ' + (trigger.className.match(/is-[a-z-]+/g) || []).join(' ');
           });
         }
+      // Smooth scroll to map when map icon is clicked
+        const mapBtns = document.querySelectorAll('.elp-map-btn');
+        mapBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const mapSection = document.querySelector('.elp-map');
+            if (mapSection) {
+              mapSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        });
       })();
     </script>
     <script src="./assets/js/main.js"></script>
