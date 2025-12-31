@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap");
+
+:root {
+  --im-font-sans: "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  --im-font-heading: "Lora", ui-serif, Georgia, "Times New Roman", Times, serif;
+
+  --im-color-bg: #0b1220;
+  --im-color-surface: #111a2e;
+  --im-color-surface-2: #172342;
+  --im-color-text: #e8eefc;
+  --im-color-muted: rgba(232, 238, 252, 0.72);
+  --im-color-border: rgba(232, 238, 252, 0.12);
+
+  --im-color-gold: #f59f0a;
+  --im-color-primary: var(--im-color-gold);
+  --im-color-primary-2: #0ea5e9;
+  --im-color-accent: #22c55e;
+  --im-color-warning: #f59e0b;
+  --im-color-danger: #ef4444;
+
+  --im-radius-sm: 10px;
+  --im-radius-md: 14px;
+  --im-radius-lg: 18px;
+
+  --im-shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.22);
+  --im-shadow-md: 0 18px 48px rgba(0, 0, 0, 0.32);
+
+  --im-container-max: 1200px;
+}
+
+:root[data-theme="light"] {
+  --im-color-bg: #f6f8ff;
+  --im-color-surface: #ffffff;
+  --im-color-surface-2: #f1f5ff;
+  --im-color-text: #0b1220;
+  --im-color-muted: rgba(11, 18, 32, 0.7);
+  --im-color-border: rgba(11, 18, 32, 0.12);
+}

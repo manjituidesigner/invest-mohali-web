@@ -1,0 +1,389 @@
+.tricity {
+  position: relative;
+  padding: 70px 0 64px;
+ background: radial-gradient(1200px 600px at 50% -10%, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0) 55%), linear-gradient(180deg, rgba(11, 18, 32, 0.92), rgb(50 66 99 / 98%));
+}
+
+.tricity .tricity-title {
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: clamp(26px, 3.2vw, 44px);
+  color: #fff;
+  margin: 0 0 26px;
+}
+
+.tricity .tricity-title .accent {
+  color: var(--im-color-primary);
+}
+
+.tricity-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.tricity-nav {
+  display: grid;
+  gap: 14px;
+  padding-top: 8px;
+}
+
+.tricity-nav a {
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: clamp(13px, 1.15vw, 15px);
+  color: rgba(232, 238, 252, 0.78);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tricity-nav a::before {
+  content: "";
+  width: 0;
+  height: 18px;
+  border-left: 2px solid transparent;
+  transition: border-color 160ms ease, width 160ms ease;
+}
+
+.tricity-nav a.is-active {
+  color: var(--im-color-primary);
+}
+
+.tricity-nav a.is-active::before {
+  width: 0;
+  border-left-color: var(--im-color-primary);
+}
+
+.tricity-panel {
+  display: none;
+  grid-column: 2;
+  grid-template-columns: 240px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.tricity-panel.is-active {
+  display: grid;
+}
+
+.tricity-map-wrap {
+  width: 100%;
+  min-height: 280px;
+  display: grid;
+  align-items: center;
+  justify-items: start;
+  /* padding: 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08); */
+}
+
+.tricity-map-figure {
+  position: relative;
+  width: clamp(190px, 28vw, 260px);
+}
+
+.tricity-map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.5));
+}
+
+.tricity-map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.tricity-map-pin-label {
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  text-shadow: 0 10px 22px rgba(0, 0, 0, 0.55);
+}
+
+.tricity-map-pin-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--im-color-primary);
+  box-shadow: 0 0 0 5px rgba(223, 140, 0, 0.18), 0 12px 26px rgba(223, 140, 0, 0.30);
+}
+
+.tricity-map-figure--mohali {
+  width: clamp(210px, 32vw, 239px);
+}
+
+.tricity-map-pin--solo {
+  gap: 0;
+}
+
+.tricity-map-pin-label--mohali {
+  font-size: 13px;
+  font-weight: 900;
+  padding: 6px 12px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.tricity-map-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.tricity-map-overlay-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.tricity-map--mohali {
+  display: grid;
+  place-items: center;
+}
+
+.tricity-map-label {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  font-size: 11px;
+}
+
+.tricity-focus-placeholder {
+  width: 100%;
+  min-height: 216px;
+  display: grid;
+  place-items: center;
+  color: rgba(232, 238, 252, 0.72);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.tricity-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tricity-focus-item {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 12px;
+}
+
+.tricity-focus-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(232, 238, 252, 0.12);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28);
+  background-size: cover;
+  background-position: center;
+  min-height: 200px;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.tricity-focus-card:hover {
+  border-color: rgba(223, 140, 0, 0.28);
+  transform: translateY(-1px);
+}
+
+.tricity-focus-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.20) 0%, rgba(0, 0, 0, 0.58) 55%, rgba(0, 0, 0, 0.85) 100%),
+    radial-gradient(400px 160px at 20% 20%, rgba(223, 140, 0, 0.10), rgba(0, 0, 0, 0) 60%);
+}
+
+.tricity-focus-content {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: -55px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  transition: bottom 180ms ease;
+}
+
+.tricity-focus-icon {
+ width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--im-color-primary);
+    border: 1px solid rgba(223, 140, 0, 0.35);
+    background: rgb(9 13 33 / 53%);
+}
+
+.tricity-focus-icon .bi{
+  font-size: 32px;
+}
+
+.tricity-focus-title {
+  color: #fff;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 20px;
+  line-height: 1.05;
+  text-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.tricity-focus-desc {
+  color: rgba(232, 238, 252, 0.78);
+  font-size: 11px;
+  line-height: 1.45;
+  max-width: 260px;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.tricity-focus-item:hover .tricity-focus-desc {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.tricity-focus-item:hover .tricity-focus-content {
+  bottom: 0;
+}
+
+.tricity-focus-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(223, 140, 0, 0.55);
+  color: var(--im-color-primary);
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.22);
+  transition: background 180ms ease, border-color 180ms ease;
+  width: 100%;
+}
+
+.tricity-focus-cta:hover,
+.tricity-focus-cta:focus {
+  background: rgba(223, 140, 0, 0.12);
+  border-color: rgba(223, 140, 0, 0.78);
+  color: var(--im-color-primary);
+}
+
+.tricity-map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tricity-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(160px, 1fr));
+  gap: 24px 34px;
+  padding-top: 6px;
+}
+
+.tricity-stat {
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.tricity-stat .value {
+  font-weight: 900;
+  color: var(--im-color-primary);
+  font-size: 26px;
+  line-height: 1.05;
+}
+
+.tricity-stat .label {
+  margin-top: 6px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 14px;
+   color: var(--im-color-primary);
+}
+
+.tricity-stat .desc {
+  margin-top: 2px;
+  font-size: 13px;
+  color: rgba(232, 238, 252, 0.62);
+  line-height: 1.35;
+}
+
+.tricity-tagline {
+  margin-top: 16px;
+  font-size: 12px;
+  color: rgba(232, 238, 252, 0.78);
+  max-width: 760px;
+}
+
+.tricity-tagline .emph {
+  color: var(--im-color-primary);
+  font-weight: 900;
+}
+
+@media (max-width: 991.98px) {
+  .tricity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tricity-panel {
+    grid-column: 1;
+    grid-template-columns: 1fr;
+  }
+
+  .tricity-stats {
+    grid-template-columns: repeat(2, minmax(160px, 1fr));
+  }
+
+  .tricity-focus-grid {
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .tricity-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .tricity-focus-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,44 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--im-font-sans);
+  background: radial-gradient(1200px 500px at 20% -10%, rgba(47, 107, 255, 0.35), transparent 60%),
+    radial-gradient(1000px 520px at 90% 0%, rgba(14, 165, 233, 0.28), transparent 55%),
+    var(--im-color-bg);
+  color: var(--im-color-text);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--im-font-heading);
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: inherit;
+}
+
+.container-im {
+  max-width: var(--im-container-max);
+}
+
+.card-im {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.03));
+  border: 1px solid var(--im-color-border);
+  border-radius: var(--im-radius-lg);
+  box-shadow: var(--im-shadow-sm);
+}
+
+.surface {
+  background: var(--im-color-surface);
+}
+
+.text-muted-im {
+  color: var(--im-color-muted) !important;
+}
+
+.hr-im {
+  border-top: 1px solid var(--im-color-border);
+  opacity: 1;
+}

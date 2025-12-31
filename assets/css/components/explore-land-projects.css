@@ -1,0 +1,509 @@
+.elp-hero {
+  background: linear-gradient(180deg, #0b1220 0%, #3f4d61e3 46%, #f7f9ffab 100%);
+  padding: 75px 0 75px;
+  color: #fff;
+}
+
+.elp-hero .hero-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.elp-hero .hero-pin {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--im-color-primary);
+  font-size: 22px;
+  flex: 0 0 auto;
+  margin-top: 6px;
+}
+
+.elp-hero .hero-title {
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 0;
+  font-size: clamp(30px, 4vw, 54px);
+  line-height: 1.1;
+}
+
+.elp-hero .hero-title .accent {
+  color: var(--im-color-primary);
+}
+
+.elp-hero .hero-lead {
+  margin: 10px 0 0;
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.elp-wrap {
+  background: #f3f6fb;
+  padding: 42px 0 64px;
+}
+
+.elp-head {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.elp-head .title {
+  margin: 0;
+  font-weight: 900;
+  color: #0b1220;
+  font-size: 28px;
+}
+
+.elp-head .subtitle {
+  margin: 8px auto 0;
+  max-width: 720px;
+  color: rgba(11, 18, 32, 0.62);
+  font-size: 13px;
+}
+
+.elp-filter-card {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 18, 32, 0.08);
+  box-shadow: 0 12px 30px rgba(11, 18, 32, 0.08);
+  padding: 18px;
+}
+
+.elp-filter-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 900;
+  color: #0b1220;
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+
+.elp-filter-title .icon {
+  color: var(--im-color-primary);
+}
+
+.elp-filter-card label {
+  font-size: 11px;
+  font-weight: 800;
+  color: rgba(11, 18, 32, 0.72);
+}
+
+.elp-filter-card .form-select {
+  border-radius: 8px;
+  border: 1px solid rgba(11, 18, 32, 0.12);
+  background: #f5f7ff;
+  font-size: 13px;
+  padding: 10px 12px;
+}
+
+.elp-filter-card .form-select:focus {
+  border-color: rgba(223, 140, 0, 0.55);
+  box-shadow: 0 0 0 0.2rem rgba(223, 140, 0, 0.18);
+}
+
+.elp-table-wrap {
+  margin-top: 18px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 18, 32, 0.08);
+  overflow: hidden;
+}
+
+.elp-table {
+  margin: 0;
+}
+
+.elp-table thead th {
+  background: #132a4d;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+  padding: 12px 14px;
+  border: 0;
+  white-space: nowrap;
+}
+
+.elp-table tbody td {
+  padding: 12px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(11, 18, 32, 0.82);
+  border-top: 1px solid rgba(11, 18, 32, 0.08);
+  vertical-align: middle;
+}
+
+.elp-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.elp-plot {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 900;
+  color: #0b1220;
+}
+
+.elp-plot .pin {
+  color: var(--im-color-primary);
+}
+
+.elp-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1;
+}
+
+.elp-badge.is-commercial {
+  background: #f59e0b;
+}
+
+.elp-badge.is-education {
+  background: #3b82f6;
+}
+
+.elp-badge.is-hospitality {
+  background: #8b5cf6;
+}
+
+.elp-badge.is-healthcare {
+  background: #ef4444;
+}
+
+.elp-badge.is-group-housing {
+  background: #10b981;
+}
+
+.elp-size {
+  color: var(--im-color-primary);
+  font-weight: 900;
+}
+
+.elp-map-btn {
+  border-radius: 8px;
+  padding: 6px 10px;
+  border: 1px solid rgba(245, 158, 11, 0.55);
+  background: rgba(245, 158, 11, 0.08);
+  color: #b45309;
+  font-weight: 900;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.elp-map-btn:hover {
+  background: rgba(245, 158, 11, 0.14);
+  color: #92400e;
+}
+
+.elp-map {
+  margin-top: 0;
+  background: #0b1220;
+  border-radius: 0;
+  border: 0;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+  padding: 44px 0;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  overflow-x: clip;
+}
+
+.elp-map-head {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.elp-map-title {
+  margin: 0;
+  font-weight: 900;
+  color: #fff;
+  font-size: 28px;
+  letter-spacing: 0.02em;
+}
+
+.elp-map-subtitle {
+  margin: 8px 0 0;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.elp-map-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.elp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.elp-pill:hover {
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.elp-pill.is-active {
+  background: rgba(59, 130, 246, 0.16);
+  border-color: rgba(59, 130, 246, 0.35);
+  color: #fff;
+}
+
+.elp-pill .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.elp-pill .dot.is-commercial {
+  background: #f59e0b;
+}
+
+.elp-pill .dot.is-education {
+  background: #3b82f6;
+}
+
+.elp-pill .dot.is-hospitality {
+  background: #8b5cf6;
+}
+
+.elp-pill .dot.is-healthcare {
+  background: #ef4444;
+}
+
+.elp-pill .dot.is-group-housing {
+  background: #10b981;
+}
+
+.elp-map-canvas {
+  position: relative;
+  height: 680px;
+  border-radius: 12px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.10)) center/2px 100% no-repeat,
+    linear-gradient(180deg, rgba(255, 255, 255, 0.10), rgba(255, 255, 255, 0.10)) center/100% 2px no-repeat,
+    linear-gradient(90deg, rgba(11, 18, 32, 0.04), rgba(11, 18, 32, 0.04)) 0 0/40px 40px,
+    linear-gradient(180deg, rgba(11, 18, 32, 0.04), rgba(11, 18, 32, 0.04)) 0 0/40px 40px,
+    linear-gradient(90deg, #eef2f7 0%, #f6f8ff 55%, #fff 100%);
+  border: 1px solid rgba(11, 18, 32, 0.10);
+}
+
+.elp-map-label {
+  position: absolute;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(11, 18, 32, 0.6);
+  padding: 10px 12px;
+}
+
+.elp-map-label.is-tl {
+  left: 0;
+  top: 0;
+}
+
+.elp-map-label.is-tr {
+  right: 0;
+  top: 0;
+}
+
+.elp-map-label.is-bl {
+  left: 0;
+  bottom: 0;
+}
+
+.elp-map-label.is-br {
+  right: 0;
+  bottom: 0;
+}
+
+.elp-pin {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 2px solid #fff;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 16px;
+}
+
+
+.elp-pin i {
+  line-height: 1;
+  transform: translateY(-0.5px);
+}
+
+.elp-pin:hover {
+  filter: brightness(1.06);
+  transform: translate(-50%, -50%) scale(1.08);
+}
+
+.elp-pin.is-commercial {
+  background: #f59e0b;
+}
+
+.elp-pin.is-education {
+  background: #3b82f6;
+}
+
+.elp-pin.is-hospitality {
+  background: #8b5cf6;
+}
+
+.elp-pin.is-healthcare {
+  background: #ef4444;
+}
+
+.elp-pin.is-group-housing {
+  background: #10b981;
+}
+
+.elp-modal {
+  border-radius: 14px;
+  border: 1px solid rgba(11, 18, 32, 0.10);
+  overflow: hidden;
+}
+
+.elp-modal .modal-body {
+  padding: 22px;
+  position: relative;
+}
+
+.elp-modal-close {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 2px solid rgba(11, 18, 32, 0.35);
+  background: #fff;
+  color: rgba(11, 18, 32, 0.85);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.elp-modal-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-right: 44px;
+}
+
+.elp-modal-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--im-color-primary);
+}
+
+.elp-modal-dot.is-commercial {
+  background: #f59e0b;
+}
+
+.elp-modal-dot.is-education {
+  background: #3b82f6;
+}
+
+.elp-modal-dot.is-hospitality {
+  background: #8b5cf6;
+}
+
+.elp-modal-dot.is-healthcare {
+  background: #ef4444;
+}
+
+.elp-modal-dot.is-group-housing {
+  background: #10b981;
+}
+
+.elp-modal-title {
+  margin: 0;
+  font-weight: 900;
+  color: #0b1220;
+  font-size: 22px;
+}
+
+.elp-modal-subtitle {
+  margin-top: 3px;
+  font-size: 12px;
+  color: rgba(11, 18, 32, 0.62);
+}
+
+.elp-modal-grid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 26px;
+}
+
+.elp-modal-k {
+  font-size: 12px;
+  color: rgba(11, 18, 32, 0.62);
+}
+
+.elp-modal-v {
+  margin-top: 2px;
+  font-weight: 900;
+  color: #0b1220;
+}
+
+.elp-modal-cta {
+  width: 100%;
+  border-radius: 12px;
+  font-weight: 900;
+  padding: 12px 16px;
+  margin-top: 18px;
+}
+
+@media (max-width: 575.98px) {
+  .elp-hero .hero-row {
+    align-items: flex-start;
+  }
+
+  .elp-hero .hero-pin {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    font-size: 20px;
+  }
+}

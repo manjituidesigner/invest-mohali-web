@@ -1,0 +1,178 @@
+.punjab-hero {
+  background: linear-gradient(180deg, #2e3443 12%, #747d8d 64%, #eef1f6 96%, #f7f7f79e 100%);
+  padding: 75px 0;
+  text-align: left;
+}
+
+.punjab-hero-content {
+  max-width: 800px;
+  margin: 0;
+}
+
+.punjab-hero-title {
+  margin: 0 0 20px;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  font-size: clamp(34px, 4.2vw, 56px);
+  line-height: 1.05;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.punjab-hero-title i {
+  font-size: clamp(28px, 3.5vw, 40px);
+  color: var(--im-color-primary);
+}
+
+.text-white {
+  color: #fff;
+}
+
+.text-orange {
+  color: var(--im-color-primary);
+}
+
+.punjab-hero-subtitle {
+  margin: 0;
+  font-size: clamp(16px, 1.8vw, 20px);
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 600px;
+}
+
+.punjab-about {
+  padding: 76px 0;
+  background: #f4f6fb;
+}
+
+.punjab-about-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.punjab-about-title {
+  margin: 0 0 22px;
+  text-align: left;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  color: #0b1220;
+  font-size: clamp(24px, 2.7vw, 34px);
+}
+
+.punjab-about-title .accent {
+  color: var(--im-color-primary);
+}
+
+.punjab-about-copy {
+  /* max-width: 760px; */
+  margin: 0 auto;
+  color: rgba(15, 23, 42, 0.78);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.punjab-about-copy p {
+  margin: 0 0 16px;
+}
+
+.punjab-about-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.punjab-features {
+  margin-top: 34px;
+}
+
+.punjab-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 22px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.punjab-feature-card {
+  border-radius: 14px;
+  border: 1px solid rgba(11, 18, 32, 0.12);
+  background: #fff;
+  padding: 26px 24px;
+}
+.punjab-feature-card:hover {
+    border-color: #ffc107;
+}
+
+.punjab-feature-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(243, 176, 0, 0.14);
+  color: var(--im-color-primary);
+  margin-bottom: 18px;
+}
+
+.punjab-feature-icon .bi {
+  font-size: 22px;
+}
+
+.punjab-feature-title {
+  margin: 0 0 10px;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  color: #0b1220;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.punjab-feature-desc {
+  margin: 0;
+  color: rgba(15, 23, 42, 0.72);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.punjab-features-cta {
+  margin-top: 26px;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.punjab-features-cta .btn-cta {
+  color: #0b1220;
+}
+
+@media (max-width: 767.98px) {
+  .punjab-hero {
+    padding: 60px 0;
+  }
+
+  .punjab-hero-title {
+    gap: 12px;
+  }
+
+  .punjab-hero-title i {
+    font-size: 28px;
+  }
+
+  .punjab-hero-subtitle {
+    font-size: 16px;
+  }
+
+  .punjab-about {
+    padding: 56px 0;
+  }
+
+  .punjab-features {
+    margin-top: 22px;
+  }
+
+  .punjab-features-grid {
+    grid-template-columns: 1fr;
+  }
+}

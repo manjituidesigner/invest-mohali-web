@@ -1,0 +1,54 @@
+@import url("./theme/tokens.css");
+@import url("./theme/base.css");
+@import url("./components/buttons.css");
+@import url("./components/header.css");
+@import url("./components/hero.css");
+@import url("./components/tricity.css");
+@import url("./components/invest-section.css");
+@import url("./components/contact.css");
+@import url("./components/explore-land-projects.css");
+@import url("./components/auctions.css");
+@import url("./components/process.css");
+@import url("./components/policies.css");
+@import url("./components/gmada.css");
+@import url("./components/footer.css");
+
+.navbar-blur {
+  background: rgba(17, 26, 46, 0.72);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--im-color-border);
+}
+
+.hero {
+  padding: 72px 0 42px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--im-color-border);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.feature-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(47, 107, 255, 0.14);
+  border: 1px solid rgba(47, 107, 255, 0.22);
+}
+
+.section {
+  padding: 56px 0;
+}
+
+.footer {
+  border-top: 1px solid var(--im-color-border);
+  padding: 28px 0;
+}

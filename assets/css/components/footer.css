@@ -1,0 +1,135 @@
+.footer {
+  background: #132a4d;
+  padding: 54px 0 22px;
+  border-top: 0;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr 1fr;
+  gap: 42px;
+  padding-bottom: 30px;
+}
+
+.footer-brand {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 14px;
+  align-items: start;
+  margin-bottom: 14px;
+}
+
+.footer-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--im-color-primary);
+  color: #0b1220;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+}
+
+.footer-brand .name {
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  margin: 0;
+}
+
+.footer-brand .sub {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: rgba(232, 238, 252, 0.72);
+}
+
+.footer-desc {
+  color: rgba(232, 238, 252, 0.72);
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0;
+}
+
+.footer-col-title {
+  color: #fff;
+  font-weight: 900;
+  margin: 10px 0 14px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: grid;
+  gap: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: rgba(232, 238, 252, 0.78);
+  font-size: 14px;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  color: #fff;
+}
+
+.footer-contact {
+  display: grid;
+  gap: 8px;
+  color: rgba(232, 238, 252, 0.78);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-contact a {
+  text-decoration: none;
+}
+
+.footer-divider {
+  border-top: 1px solid rgba(232, 238, 252, 0.14);
+  margin: 18px 0 0;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 18px;
+}
+
+.footer-bottom .copy {
+  color: rgba(232, 238, 252, 0.65);
+  font-size: 14px;
+}
+
+.footer-bottom .bottom-links {
+  display: inline-flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom .bottom-links a {
+  text-decoration: none;
+  color: rgba(232, 238, 252, 0.72);
+  font-size: 14px;
+}
+
+.footer-bottom .bottom-links a:hover,
+.footer-bottom .bottom-links a:focus {
+  color: #fff;
+}
+
+@media (max-width: 991.98px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

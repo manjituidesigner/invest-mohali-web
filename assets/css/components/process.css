@@ -1,0 +1,121 @@
+.process-hero {
+ background: linear-gradient(180deg, #2e3443 12%, #747d8d 64%, #eef1f6 96%, #f7f7f79e 100%);
+  padding: 75px 0;
+}
+
+.process-hero-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  font-size: clamp(34px, 4.2vw, 56px);
+  line-height: 1.05;
+}
+
+.process-hero-title .icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.process-hero-title .accent {
+  color: var(--im-color-primary);
+}
+
+.process-hero-subtitle {
+  margin: 12px 0 0;
+  max-width: 760px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+.process-wrap {
+  background: #f3f6fb;
+  padding: 75px 0;
+}
+
+.process-card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid rgba(11, 18, 32, 0.10);
+  box-shadow: 0 16px 42px rgba(11, 18, 32, 0.08);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.process-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.process-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  color: var(--im-color-primary);
+  flex: 0 0 auto;
+}
+
+.process-card-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  color: #0b1220;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.process-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 10px;
+  border: 2px solid #132a4d;
+  background: #fff;
+  color: #132a4d;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 14px;
+  white-space: nowrap;
+  min-width: 180px;
+}
+
+.process-download-btn:hover {
+  background: var(--im-color-primary);
+  border-color: var(--im-color-primary);
+  color: #fff;
+}
+
+@media (max-width: 575.98px) {
+  .process-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .process-download-btn {
+    width: 100%;
+  }
+}
