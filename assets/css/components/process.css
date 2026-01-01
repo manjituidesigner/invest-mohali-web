@@ -45,6 +45,16 @@
   padding: 75px 0;
 }
 
+body.page-process {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body.page-process .footer {
+  margin-top: auto;
+}
+
 .process-card {
   background: #fff;
   border-radius: 12px;
