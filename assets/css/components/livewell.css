@@ -716,6 +716,10 @@
     gap: 22px;
   }
 
+  .livewell-planning-media {
+    order: -1;
+  }
+
   .livewell-planning-cards {
     grid-template-columns: 1fr;
   }
@@ -758,6 +762,10 @@
   .livewell-housing-grid {
     grid-template-columns: 1fr;
     gap: 22px;
+  }
+
+  .livewell-housing-media {
+    order: -1;
   }
 
   .livewell-housing-media img {

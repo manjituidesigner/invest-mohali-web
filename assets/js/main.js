@@ -2,6 +2,38 @@
   const yearEl = document.querySelector('[data-year]');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  const currentPath = (() => {
+    try {
+      const path = window.location.pathname || '';
+      const last = path.split('/').filter(Boolean).pop();
+      return (last || '').toLowerCase();
+    } catch {
+      return '';
+    }
+  })();
+
+  if (currentPath) {
+    const dropdownLinks = document.querySelectorAll('.navbar-nav .dropdown-menu a.dropdown-item[href]');
+    dropdownLinks.forEach((link) => {
+      let linkPath = '';
+      try {
+        const url = new URL(link.getAttribute('href') || '', window.location.href);
+        linkPath = (url.pathname.split('/').filter(Boolean).pop() || '').toLowerCase();
+      } catch {
+        linkPath = '';
+      }
+
+      if (!linkPath) return;
+      if (linkPath !== currentPath) return;
+
+      link.classList.add('is-active');
+
+      const dropdownLi = link.closest('li.nav-item.dropdown');
+      const toggle = dropdownLi?.querySelector(':scope > a.nav-link.dropdown-toggle');
+      if (toggle) toggle.classList.add('is-active');
+    });
+  }
+
   const tricityTabs = document.querySelectorAll('[data-tricity-tab]');
   if (tricityTabs.length) {
     const tricityPanels = document.querySelectorAll('[data-tricity-panel]');

@@ -13,6 +13,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
 
     <link rel="stylesheet" href="./assets/css/main.css" />
+    <link rel="stylesheet" href="./assets/css/components/playwell.css" />
 
     <style>
       :root { --im-font-sans: "Roboto", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, "Noto Sans", "Liberation Sans", sans-serif; }
@@ -169,9 +170,177 @@
       </nav>
     </header>
 
-    <section class="section">
+    <section class="playwell-hero">
       <div class="container container-im">
-        <h1 class="h3" style="color: #0b1220; font-weight: 900;">Play Well</h1>
+        <div class="playwell-hero-inner">
+          <h1 class="playwell-hero-title">
+            <span class="playwell-hero-mark"><i class="bi bi-tree"></i></span>
+            <span class="word">PLAY</span><span class="word accent">WELL</span>
+          </h1>
+          <div class="playwell-hero-subtitle">City designed for holistic lifestyle: Nature, sports, culture, outdoors, and community living</div>
+
+          <div id="playwellTestimonials" class="carousel slide playwell-testimonials" data-bs-ride="carousel" data-bs-interval="6500">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="playwell-testimonial">
+                  <div class="playwell-quote"><i class="bi bi-quote"></i></div>
+                  <div class="playwell-testimonial-text">&ldquo;Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.&rdquo;</div>
+                  <div class="playwell-testimonial-meta">
+                    <span class="playwell-testimonial-avatar" aria-hidden="true"></span>
+                    <div>
+                      <div class="playwell-testimonial-name">Firstname Lastname</div>
+                      <div class="playwell-testimonial-role">Designation, Company</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="playwell-testimonial">
+                  <div class="playwell-quote"><i class="bi bi-quote"></i></div>
+                  <div class="playwell-testimonial-text">&ldquo;From sports complexes and parks to vibrant cultural spaces, the city makes recreation and wellbeing a part of everyday life.&rdquo;</div>
+                  <div class="playwell-testimonial-meta">
+                    <span class="playwell-testimonial-avatar" aria-hidden="true"></span>
+                    <div>
+                      <div class="playwell-testimonial-name">Firstname Lastname</div>
+                      <div class="playwell-testimonial-role">Designation, Company</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="playwell-testimonial">
+                  <div class="playwell-quote"><i class="bi bi-quote"></i></div>
+                  <div class="playwell-testimonial-text">&ldquo;Community-first planning, green spaces, and outdoor experiences create a balanced lifestyle for families and young professionals.&rdquo;</div>
+                  <div class="playwell-testimonial-meta">
+                    <span class="playwell-testimonial-avatar" aria-hidden="true"></span>
+                    <div>
+                      <div class="playwell-testimonial-name">Firstname Lastname</div>
+                      <div class="playwell-testimonial-role">Designation, Company</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-indicators playwell-indicators">
+              <button type="button" data-bs-target="#playwellTestimonials" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+              <button type="button" data-bs-target="#playwellTestimonials" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+              <button type="button" data-bs-target="#playwellTestimonials" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="playwell-growth">
+      <div class="container container-im">
+        <div class="playwell-growth-head">
+          <h2 class="playwell-growth-title">Comprehensive Proposition with Vibrant Culture,<br />
+            <span class="accent">Sports Avenues and Superior Quality of Life</span>
+          </h2>
+          <div class="playwell-growth-subtitle">Key Growth Drivers</div>
+        </div>
+
+        <div class="playwell-growth-grid">
+          <div class="playwell-growth-media">
+            <img src="./assets/images/playwell-pca-stadium-pgNKCsDo.jpg" alt="Sports ecosystem" />
+          </div>
+
+          <div class="playwell-growth-content">
+            <h3 class="playwell-growth-kicker">Sports Hub</h3>
+            <div class="playwell-growth-pill"><i class="bi bi-trophy"></i> PCA Stadium &amp; Beyond</div>
+
+            <div class="playwell-growth-card">
+              <p class="playwell-growth-copy">Cricket stadiums, hockey grounds, golf courses, sports academies - Mohali is home to world-class sports infrastructure that attracts national and international sporting events.</p>
+              <div class="playwell-growth-chips">
+                <span class="playwell-chip playwell-chip--blue"><span class="dot" aria-hidden="true"></span> Cricket Stadiums</span>
+                <span class="playwell-chip playwell-chip--green"><span class="dot" aria-hidden="true"></span> Hockey Grounds</span>
+                <span class="playwell-chip playwell-chip--purple"><span class="dot" aria-hidden="true"></span> Golf Courses</span>
+                <span class="playwell-chip playwell-chip--gold"><span class="dot" aria-hidden="true"></span> Sports Academies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="playwell-culture">
+      <div class="playwell-culture-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="playwell-culture-grid">
+          <div class="playwell-culture-content">
+            <h3 class="playwell-culture-kicker">Culture &amp; Social Life</h3>
+            <div class="playwell-culture-pill"><i class="bi bi-award"></i> Punjab Equestrian Festival</div>
+
+            <div class="playwell-culture-card">
+              <p class="playwell-culture-copy">Museums, art district, cafes, community events and festivals - Experience Punjab's rich cultural heritage through vibrant events, artistic expressions, and community gatherings.</p>
+              <div class="playwell-culture-chips">
+                <span class="playwell-chip playwell-chip--purple"><span class="dot" aria-hidden="true"></span> Museums</span>
+                <span class="playwell-chip playwell-chip--pink"><span class="dot" aria-hidden="true"></span> Art District</span>
+                <span class="playwell-chip playwell-chip--gold"><span class="dot" aria-hidden="true"></span> Cafes &amp; Dining</span>
+                <span class="playwell-chip playwell-chip--green"><span class="dot" aria-hidden="true"></span> Festivals</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="playwell-culture-media">
+            <img src="./assets/images/playwell-equestrian-BzARqkHT.jpg" alt="Culture and social life" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="playwell-nature">
+      <div class="playwell-nature-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="playwell-nature-grid">
+          <div class="playwell-nature-media">
+            <img src="./assets/images/playwell-shivalik-foothills-aEKNiXb4.jpg" alt="Nature and outdoors" />
+          </div>
+
+          <div class="playwell-nature-content">
+            <h3 class="playwell-nature-kicker">Nature &amp; Outdoors</h3>
+            <div class="playwell-nature-pill"><i class="bi bi-triangle"></i> Shivalik Foothills</div>
+
+            <div class="playwell-nature-card">
+              <p class="playwell-nature-copy">Lakes &amp; wildlife sanctuary, hills, leisure trails, proximity to major hill stations - Mohali offers unparalleled access to nature with the majestic Shivalik foothills as a backdrop.</p>
+              <div class="playwell-nature-chips">
+                <span class="playwell-chip playwell-chip--green"><span class="dot" aria-hidden="true"></span> Lakes &amp; Sanctuary</span>
+                <span class="playwell-chip playwell-chip--blue"><span class="dot" aria-hidden="true"></span> Hill Trails</span>
+                <span class="playwell-chip playwell-chip--gold"><span class="dot" aria-hidden="true"></span> Leisure Walks</span>
+                <span class="playwell-chip playwell-chip--purple"><span class="dot" aria-hidden="true"></span> Hill Stations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="playwell-family">
+      <div class="playwell-family-divider" aria-hidden="true"></div>
+      <div class="container container-im">
+        <div class="playwell-family-grid">
+          <div class="playwell-family-content">
+            <h3 class="playwell-family-kicker">Family Friendly Lifestyle</h3>
+            <div class="playwell-family-pill"><i class="bi bi-people"></i> Chhat Bir Zoo</div>
+
+            <div class="playwell-family-card">
+              <p class="playwell-family-copy">Parks, gardens, safe evening culture, child-friendly public spaces - Mohali prioritizes family well-being with safe neighborhoods and abundant recreational spaces for all ages.</p>
+              <div class="playwell-family-chips">
+                <span class="playwell-chip playwell-chip--gold"><span class="dot" aria-hidden="true"></span> Parks &amp; Gardens</span>
+                <span class="playwell-chip playwell-chip--green"><span class="dot" aria-hidden="true"></span> Safe Evenings</span>
+                <span class="playwell-chip playwell-chip--blue"><span class="dot" aria-hidden="true"></span> Play Areas</span>
+                <span class="playwell-chip playwell-chip--purple"><span class="dot" aria-hidden="true"></span> Public Spaces</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="playwell-family-media">
+            <img src="./assets/images/playwell-chhatbir-zoo-DvaU-_fv.jpg" alt="Family friendly lifestyle" />
+          </div>
+        </div>
       </div>
     </section>
 

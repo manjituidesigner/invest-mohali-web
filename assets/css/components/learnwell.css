@@ -1,0 +1,767 @@
+.learnwell-hero {
+  position: relative;
+  padding: 92px 0 74px;
+  background-image: url("/assets/images/learn-well.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.learnwell-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(11, 18, 32, 0.82) 0%, rgba(11, 18, 32, 0.88) 55%, rgba(11, 18, 32, 0.94) 100%),
+    radial-gradient(700px 360px at 50% 20%, rgba(245, 159, 10, 0.10), rgba(0, 0, 0, 0) 60%);
+}
+
+.learnwell-hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.learnwell-hero-title {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #fff;
+  font-size: clamp(40px, 5vw, 55px);
+  line-height: 1.05;
+}
+
+.learnwell-hero-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.learnwell-hero-mark .bi {
+  font-size: 36px;
+  color: var(--im-color-primary);
+}
+
+.learnwell-hero-title .word {
+  color: #fff;
+}
+
+.learnwell-hero-title .word.accent {
+  color: var(--im-color-primary);
+}
+
+.learnwell-hero-subtitle {
+  margin: 10px auto 0;
+  max-width: 740px;
+  font-family: var(--im-font-heading);
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.learnwell-testimonials {
+  margin: 40px auto 0;
+  max-width: 860px;
+}
+
+.learnwell-testimonial {
+  padding: 22px 18px 28px;
+}
+
+.learnwell-quote {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  border: 1px solid rgba(245, 159, 10, 0.45);
+  color: var(--im-color-primary);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.learnwell-quote .bi {
+  font-size: 18px;
+}
+
+.learnwell-testimonial-text {
+  margin: 0 auto;
+  max-width: 760px;
+  font-family: var(--im-font-heading);
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.learnwell-testimonial-meta {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.learnwell-testimonial-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(245, 159, 10, 0.35);
+  border: 1px solid rgba(245, 159, 10, 0.65);
+}
+
+.learnwell-testimonial-name {
+  font-weight: 800;
+  font-size: 13px;
+  color: #fff;
+}
+
+.learnwell-testimonial-role {
+  font-size: 11px;
+  color: rgba(245, 159, 10, 0.85);
+}
+
+.learnwell-indicators {
+  margin: 20px auto 0;
+}
+
+.learnwell-indicators [data-bs-target] {
+  width: 18px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  border: 0;
+  margin: 0 4px;
+}
+
+.learnwell-indicators .active {
+  background: var(--im-color-primary);
+}
+
+.learnwell-growth {
+  padding: 76px 0 86px;
+  background: #0b1220;
+}
+
+.learnwell-growth-head {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.learnwell-growth-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  font-size: clamp(26px, 3.2vw, 32px);
+}
+
+.learnwell-growth-title .accent {
+  color: var(--im-color-primary);
+}
+
+.learnwell-growth-subtitle {
+  margin-top: 8px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.learnwell-growth-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.68fr) 1.32fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.learnwell-growth-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.learnwell-strengths {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.learnwell-strengths-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.learnwell-strengths-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.68fr) 1.32fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.learnwell-strengths-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.learnwell-strengths-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.learnwell-strengths-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.learnwell-strengths-pill .bi {
+  color: rgba(34, 211, 238, 0.95);
+}
+
+.learnwell-strengths-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+.learnwell-strength-card {
+  text-align: center;
+  padding: 22px 18px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.learnwell-strength-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+  border: 1px solid color-mix(in srgb, var(--learnwell-strength-accent, var(--im-color-primary)) 55%, transparent);
+  background: color-mix(in srgb, var(--learnwell-strength-accent, var(--im-color-primary)) 18%, rgba(0, 0, 0, 0));
+  color: var(--learnwell-strength-accent, var(--im-color-primary));
+}
+
+.learnwell-strength-icon .bi {
+  font-family: "bootstrap-icons" !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-block;
+  font-size: 20px;
+}
+
+.learnwell-strength-title {
+  font-weight: 900;
+  font-size: 14px;
+  color: var(--im-color-primary);
+}
+
+.learnwell-strength-sub {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.learnwell-strength-card--cyan {
+  --learnwell-strength-accent: #22d3ee;
+}
+
+.learnwell-strength-card--green {
+  --learnwell-strength-accent: #22c55e;
+}
+
+.learnwell-strength-card--purple {
+  --learnwell-strength-accent: #a855f7;
+}
+
+.learnwell-strength-card--cyan .learnwell-strength-title,
+.learnwell-strength-card--green .learnwell-strength-title,
+.learnwell-strength-card--purple .learnwell-strength-title {
+  color: var(--learnwell-strength-accent);
+}
+
+.learnwell-multi {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.learnwell-multi-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.learnwell-multi-grid {
+  display: grid;
+  grid-template-columns: 1.32fr minmax(260px, 0.68fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.learnwell-multi-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.learnwell-multi-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 159, 10, 0.35);
+  background: rgba(245, 159, 10, 0.12);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.learnwell-multi-pill .bi {
+  color: rgba(245, 159, 10, 0.95);
+}
+
+.learnwell-multi-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.learnwell-multi-card {
+  text-align: center;
+  padding: 22px 18px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.learnwell-multi-badge {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+  border: 1px solid currentColor;
+  background: rgba(0, 0, 0, 0.12);
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  font-size: 14px;
+}
+
+.learnwell-multi-card-title {
+  font-weight: 900;
+  font-size: 13px;
+  color: var(--im-color-primary);
+}
+
+.learnwell-multi-card-sub {
+  margin-top: 8px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.learnwell-multi-card--cyan {
+  color: #22d3ee;
+}
+
+.learnwell-multi-card--green {
+  color: #22c55e;
+}
+
+.learnwell-multi-card--purple {
+  color: #a855f7;
+}
+
+.learnwell-multi-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.learnwell-growth-kicker {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.learnwell-growth-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.learnwell-growth-pill .bi {
+  color: rgba(34, 211, 238, 0.95);
+}
+
+.learnwell-stat {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 18px;
+  align-items: center;
+  padding: 22px 22px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.learnwell-stat-badge {
+  width: 74px;
+  height: 74px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(34, 211, 238, 0.16);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+  color: rgba(34, 211, 238, 0.95);
+}
+
+.learnwell-stat-value {
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.learnwell-stat-title {
+  font-weight: 900;
+  font-size: 16px;
+  color: var(--im-color-primary);
+}
+
+.learnwell-stat-text {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.learnwell-institutes {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.learnwell-institutes-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.learnwell-institutes-grid {
+  display: grid;
+  grid-template-columns: 1.32fr minmax(260px, 0.68fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.learnwell-institutes-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.learnwell-institutes-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: rgba(168, 85, 247, 0.12);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.learnwell-institutes-pill .bi {
+  color: rgba(168, 85, 247, 0.95);
+}
+
+.learnwell-institutes-cards {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.learnwell-institute-card {
+  text-align: center;
+  padding: 18px 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.learnwell-institute-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 12px;
+  border: 1px solid color-mix(in srgb, var(--learnwell-institute-accent, var(--im-color-primary)) 55%, transparent);
+  background: color-mix(in srgb, var(--learnwell-institute-accent, var(--im-color-primary)) 18%, rgba(0, 0, 0, 0));
+  color: var(--learnwell-institute-accent, var(--im-color-primary));
+}
+
+.learnwell-institute-icon .bi {
+  font-family: "bootstrap-icons" !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-block;
+  font-size: 18px;
+}
+
+.learnwell-institute-icon .bi::before {
+  display: inline-block;
+}
+
+.learnwell-institute-title {
+  font-weight: 900;
+  font-size: 13px;
+  color: var(--im-color-primary);
+}
+
+.learnwell-institute-sub {
+  margin-top: 6px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.learnwell-institute-card--purple {
+  --learnwell-institute-accent: #a855f7;
+}
+
+.learnwell-institute-card--cyan {
+  --learnwell-institute-accent: #22d3ee;
+}
+
+.learnwell-institute-card--green {
+  --learnwell-institute-accent: #22c55e;
+}
+
+.learnwell-institute-card--gold {
+  --learnwell-institute-accent: var(--im-color-primary);
+}
+
+.learnwell-institute-card--purple .learnwell-institute-title,
+.learnwell-institute-card--cyan .learnwell-institute-title,
+.learnwell-institute-card--green .learnwell-institute-title,
+.learnwell-institute-card--gold .learnwell-institute-title {
+  color: var(--learnwell-institute-accent);
+}
+
+.learnwell-institutes-desc {
+  margin-top: 18px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.learnwell-institutes-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .learnwell-hero {
+    padding: 76px 0 64px;
+  }
+
+  .learnwell-hero-mark .bi {
+    font-size: 30px;
+  }
+
+  .learnwell-hero-subtitle {
+    font-size: 13px;
+  }
+
+  .learnwell-testimonials {
+    margin-top: 30px;
+  }
+
+  .learnwell-testimonial-text {
+    font-size: 14px;
+  }
+
+  .learnwell-growth {
+    padding: 62px 0 70px;
+  }
+
+  .learnwell-growth-head {
+    margin-bottom: 30px;
+  }
+
+  .learnwell-growth-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .learnwell-growth-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .learnwell-stat {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .learnwell-stat-badge {
+    width: 64px;
+    height: 64px;
+  }
+
+  .learnwell-institutes {
+    padding: 0 0 70px;
+  }
+
+  .learnwell-institutes-divider {
+    margin: 0 0 30px;
+  }
+
+  .learnwell-institutes-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .learnwell-institutes-media {
+    order: -1;
+  }
+
+  .learnwell-institutes-cards {
+    grid-template-columns: repeat(2, minmax(140px, 1fr));
+  }
+
+  .learnwell-institutes-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .learnwell-strengths {
+    padding: 0 0 70px;
+  }
+
+  .learnwell-strengths-divider {
+    margin: 0 0 30px;
+  }
+
+  .learnwell-strengths-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .learnwell-strengths-media {
+    order: -1;
+  }
+
+  .learnwell-strengths-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .learnwell-strengths-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .learnwell-multi {
+    padding: 0 0 70px;
+  }
+
+  .learnwell-multi-divider {
+    margin: 0 0 30px;
+  }
+
+  .learnwell-multi-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .learnwell-multi-media {
+    order: -1;
+  }
+
+  .learnwell-multi-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .learnwell-multi-cards {
+    grid-template-columns: 1fr;
+  }
+}

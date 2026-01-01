@@ -1,0 +1,625 @@
+.playwell-hero {
+  position: relative;
+  padding: 92px 0 74px;
+  background-image: url("/assets/images/playwell-hero-CncgG7UE.jpg");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.playwell-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(11, 18, 32, 0.82) 0%, rgba(11, 18, 32, 0.88) 55%, rgba(11, 18, 32, 0.94) 100%),
+    radial-gradient(700px 360px at 50% 20%, rgba(245, 159, 10, 0.10), rgba(0, 0, 0, 0) 60%);
+}
+
+.playwell-hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.playwell-hero-title {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #fff;
+  font-size: clamp(40px, 5vw, 55px);
+  line-height: 1.05;
+}
+
+.playwell-hero-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.playwell-hero-mark .bi {
+  font-size: 36px;
+  color: var(--im-color-primary);
+}
+
+.playwell-hero-title .word {
+  color: #fff;
+}
+
+.playwell-hero-title .word.accent {
+  color: var(--im-color-primary);
+}
+
+.playwell-hero-subtitle {
+  margin: 10px auto 0;
+  max-width: 740px;
+  font-family: var(--im-font-heading);
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.playwell-testimonials {
+  margin: 40px auto 0;
+  max-width: 860px;
+}
+
+.playwell-testimonial {
+  padding: 22px 18px 28px;
+}
+
+.playwell-quote {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  border: 1px solid rgba(245, 159, 10, 0.45);
+  color: var(--im-color-primary);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.playwell-quote .bi {
+  font-size: 18px;
+}
+
+.playwell-testimonial-text {
+  margin: 0 auto;
+  max-width: 760px;
+  font-family: var(--im-font-heading);
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.playwell-testimonial-meta {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.playwell-testimonial-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: rgba(245, 159, 10, 0.35);
+  border: 1px solid rgba(245, 159, 10, 0.65);
+}
+
+.playwell-testimonial-name {
+  font-weight: 800;
+  font-size: 13px;
+  color: #fff;
+}
+
+.playwell-testimonial-role {
+  font-size: 11px;
+  color: rgba(245, 159, 10, 0.85);
+}
+
+.playwell-indicators {
+  margin: 20px auto 0;
+}
+
+.playwell-indicators [data-bs-target] {
+  width: 18px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  border: 0;
+  margin: 0 4px;
+}
+
+.playwell-indicators .active {
+  background: var(--im-color-primary);
+}
+
+.playwell-growth {
+  padding: 76px 0 86px;
+  background: #0b1220;
+}
+
+.playwell-growth-head {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.playwell-growth-title {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: #fff;
+  font-size: clamp(26px, 3.2vw, 34px);
+}
+
+.playwell-growth-title .accent {
+  color: var(--im-color-primary);
+}
+
+.playwell-growth-subtitle {
+  margin-top: 8px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.playwell-growth-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.68fr) 1.32fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.playwell-growth-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.playwell-growth-kicker {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.playwell-growth-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.playwell-growth-pill .bi {
+  color: rgba(34, 211, 238, 0.95);
+}
+
+.playwell-growth-card {
+  margin-top: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+  padding: 18px 18px 16px;
+}
+
+.playwell-growth-copy {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.playwell-growth-chips {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.playwell-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: rgba(15, 23, 42, 0.70);
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.playwell-chip .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.playwell-chip--blue {
+  color: #22d3ee;
+}
+
+.playwell-chip--green {
+  color: #22c55e;
+}
+
+.playwell-chip--purple {
+  color: #a855f7;
+}
+
+.playwell-chip--pink {
+  color: #ec4899;
+}
+
+.playwell-chip--gold {
+  color: var(--im-color-primary);
+}
+
+.playwell-culture {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.playwell-culture-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.playwell-culture-grid {
+  display: grid;
+  grid-template-columns: 1.32fr minmax(260px, 0.68fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.playwell-culture-kicker {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.playwell-culture-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.playwell-culture-pill .bi {
+  color: rgba(168, 85, 247, 0.95);
+}
+
+.playwell-culture-card {
+  margin-top: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+  padding: 18px 18px 16px;
+}
+
+.playwell-culture-copy {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.playwell-culture-chips {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.playwell-culture-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.playwell-nature {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.playwell-nature-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.playwell-nature-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.68fr) 1.32fr;
+  gap: 42px;
+  align-items: center;
+}
+
+.playwell-nature-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+.playwell-nature-kicker {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.playwell-nature-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.playwell-nature-pill .bi {
+  color: rgba(34, 197, 94, 0.95);
+}
+
+.playwell-nature-card {
+  margin-top: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+  padding: 18px 18px 16px;
+}
+
+.playwell-nature-copy {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.playwell-nature-chips {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.playwell-family {
+  padding: 0 0 88px;
+  background: #0b1220;
+}
+
+.playwell-family-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin: 0 0 46px;
+}
+
+.playwell-family-grid {
+  display: grid;
+  grid-template-columns: 1.32fr minmax(260px, 0.68fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.playwell-family-kicker {
+  margin: 0;
+  font-family: var(--im-font-heading);
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--im-color-primary);
+  font-size: clamp(22px, 2.6vw, 32px);
+}
+
+.playwell-family-pill {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 159, 10, 0.35);
+  background: rgba(15, 23, 42, 0.72);
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.playwell-family-pill .bi {
+  color: rgba(245, 159, 10, 0.95);
+}
+
+.playwell-family-card {
+  margin-top: 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+  padding: 18px 18px 16px;
+}
+
+.playwell-family-copy {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.playwell-family-chips {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.playwell-family-media img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  max-height: 300px;
+  display: block;
+  border-radius: 18px;
+  border: 1px solid rgba(232, 238, 252, 0.10);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .playwell-hero {
+    padding: 76px 0 64px;
+  }
+
+  .playwell-hero-mark .bi {
+    font-size: 30px;
+  }
+
+  .playwell-hero-subtitle {
+    font-size: 13px;
+  }
+
+  .playwell-testimonials {
+    margin-top: 30px;
+  }
+
+  .playwell-testimonial-text {
+    font-size: 14px;
+  }
+
+  .playwell-growth {
+    padding: 62px 0 70px;
+  }
+
+  .playwell-growth-head {
+    margin-bottom: 30px;
+  }
+
+  .playwell-growth-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .playwell-growth-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .playwell-culture {
+    padding: 0 0 70px;
+  }
+
+  .playwell-culture-divider {
+    margin: 0 0 30px;
+  }
+
+  .playwell-culture-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .playwell-culture-media {
+    order: -1;
+  }
+
+  .playwell-culture-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .playwell-nature {
+    padding: 0 0 70px;
+  }
+
+  .playwell-nature-divider {
+    margin: 0 0 30px;
+  }
+
+  .playwell-nature-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .playwell-nature-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+
+  .playwell-family {
+    padding: 0 0 70px;
+  }
+
+  .playwell-family-divider {
+    margin: 0 0 30px;
+  }
+
+  .playwell-family-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .playwell-family-media {
+    order: -1;
+  }
+
+  .playwell-family-media img {
+    min-height: 220px;
+    max-height: 260px;
+  }
+}

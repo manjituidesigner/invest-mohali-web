@@ -258,10 +258,19 @@
   color: rgba(255, 255, 255, 0.92);
 }
 
+ .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item.is-active {
+  background: var(--im-focus-active);
+  color: rgba(255, 255, 255, 0.92);
+ }
+
 .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item:hover .im-focus-title,
 .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item:focus .im-focus-title {
   color: var(--im-color-primary);
 }
+
+ .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item.is-active .im-focus-title {
+  color: var(--im-color-primary);
+ }
 
 .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item:hover .im-focus-icon,
 .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item:focus .im-focus-icon {
@@ -269,6 +278,12 @@
   border-color: rgba(243, 176, 0, 0.18);
   color: var(--im-color-primary);
 }
+
+ .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item.is-active .im-focus-icon {
+  background: rgba(243, 176, 0, 0.12);
+  border-color: rgba(243, 176, 0, 0.18);
+  color: var(--im-color-primary);
+ }
 
 .navbar-nav .dropdown-menu.im-focus-menu .im-focus-icon {
   width: 34px;
@@ -309,6 +324,10 @@
 .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item:focus .im-focus-arrow {
   color: var(--im-color-primary);
 }
+
+ .navbar-nav .dropdown-menu.im-focus-menu .im-focus-item.is-active .im-focus-arrow {
+  color: var(--im-color-primary);
+ }
 
 @media (min-width: 992px) {
   .navbar-nav .dropdown-menu.im-focus-menu {
@@ -354,10 +373,19 @@
   color: rgba(255, 255, 255, 0.92);
 }
 
+ .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item.is-active {
+  background: var(--im-invest-active);
+  color: rgba(255, 255, 255, 0.92);
+ }
+
 .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item:hover .im-invest-title,
 .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item:focus .im-invest-title {
   color: var(--im-color-primary);
 }
+
+ .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item.is-active .im-invest-title {
+  color: var(--im-color-primary);
+ }
 
 .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item:hover .im-invest-icon,
 .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item:focus .im-invest-icon {
@@ -365,6 +393,12 @@
   border-color: rgba(243, 176, 0, 0.18);
   color: var(--im-color-primary);
 }
+
+ .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item.is-active .im-invest-icon {
+  background: rgba(243, 176, 0, 0.12);
+  border-color: rgba(243, 176, 0, 0.18);
+  color: var(--im-color-primary);
+ }
 
 .navbar-nav .dropdown-menu.im-invest-menu .im-invest-icon {
   width: 34px;
@@ -405,6 +439,14 @@
 .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item:focus .im-invest-arrow {
   color: var(--im-color-primary);
 }
+
+ .navbar-nav .dropdown-menu.im-invest-menu .im-invest-item.is-active .im-invest-arrow {
+  color: var(--im-color-primary);
+ }
+
+ .site-header .nav-link.dropdown-toggle.is-active {
+  color: var(--im-color-primary);
+ }
 
 @media (min-width: 992px) {
   .navbar-nav .dropdown-menu.im-invest-menu {
